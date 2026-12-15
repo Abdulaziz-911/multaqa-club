@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تواصل معنا | ملتقى</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container nav-wrapper">
+      <a href="index.html" class="logo">ملتقى</a>
+      <nav>
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="news.html">الأخبار والأنشطة</a></li>
+          <li><a href="projects.html">المشاريع الطلابية</a></li>
+          <li><a href="about.html">عن النادي</a></li>
+          <li><a href="contact.html" class="active">تواصل معنا</a></li>
+        </ul>
+      </nav>
+      <a href="contact.html" class="btn-primary">انضم إلينا</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-header">
+      <h1>تواصل معنا</h1>
+      <p>نسعد باستقبال استفساراتكم، مقترحاتكم للأنشطة القادمة، أو طلبات الانضمام للنادي.</p>
+    </div>
+
+    <div class="two-col">
+      <div class="box">
+        <form onsubmit="event.preventDefault(); alert('تم استلام رسالتك بنجاح!');">
+          <div class="form-group">
+            <label for="name">الاسم الكامل</label>
+            <input type="text" id="name" required placeholder="أدخل اسمك">
+          </div>
+          <div class="form-group">
+            <label for="email">البريد الجامعي</label>
+            <input type="email" id="email" required placeholder="example@qu.edu.sa">
+          </div>
+          <div class="form-group">
+            <label for="subject">الموضوع</label>
+            <input type="text" id="subject" required placeholder="انضمام للنادي / استفسار">
+          </div>
+          <div class="form-group">
+            <label for="message">رسالتك</label>
+            <textarea id="message" rows="4" required placeholder="اكتب رسالتك هنا..."></textarea>
+          </div>
+          <button type="submit" class="btn-primary">إرسال الرسالة</button>
+        </form>
+      </div>
+
+      <div class="box">
+        <h3>معلومات التواصل</h3>
+        <p style="margin-top: 15px;"><strong>المقر:</strong> الكلية التطبيقية — مبنى الأنشطة الطلابية</p>
+        <p style="margin-top: 12px;"><strong>ساعات العمل:</strong> الأحد إلى الخميس (8:00 ص – 4:00 م)</p>
+        <p style="margin-top: 12px;"><strong>البريد الإلكتروني:</strong> multaqa-club@example.com</p>
+        <p style="margin-top: 12px;"><strong>مستودع المشروع:</strong> GitHub / Cloudflare Pages</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>نادي ملتقى الطلابي &copy; 2026 — مستضاف عبر Cloudflare CDN ومفتوح المصدر على GitHub</p>
+    </div>
+  </footer>
+
+</body>
+</html>
